@@ -1,0 +1,6 @@
+{
+  "name": "LinguaLive — 85+ Languages Live Voice, Text & Camera Translator",
+  "description": "Real-time speech-to-speech live translation, voice recognition, text dictation, and camera OCR scanning across 85+ languages.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
